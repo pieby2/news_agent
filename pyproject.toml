@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "news-summarization-agent"
+version = "0.1.0"
+description = "AI-powered news summarization with LangGraph agents"
+requires-python = ">=3.10"
+
+dependencies = [
+    "fastapi==0.104.1",
+    "uvicorn[standard]==0.24.0",
+    "streamlit==1.28.1",
+    "langgraph==0.0.20",
+    "langchain==0.0.340",
+    "langchain-community==0.0.10",
+    "ollama==0.1.0",
+    "qdrant-client==1.7.3",
+    "redis==5.0.0",
+    "feedparser==6.0.10",
+    "requests==2.31.0",
+    "pydantic==2.5.0",
+    "python-dotenv==1.0.0",
+    "httpx==0.25.2",
+]
